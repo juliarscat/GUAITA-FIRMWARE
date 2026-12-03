@@ -1,0 +1,11 @@
+App(
+    appid="guaita_sant_jordi",
+    name="Sant Jordi",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="sant_jordi_app",
+    requires=["gui"],
+    stack_size=2048,
+    order=23,
+    fap_category="Catalanades",
+    fap_version=(0, 1),
+)

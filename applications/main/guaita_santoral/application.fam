@@ -1,0 +1,11 @@
+App(
+    appid="guaita_santoral",
+    name="Santoral",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="santoral_app",
+    requires=["gui"],
+    stack_size=2048,
+    order=26,
+    fap_category="Catalanades",
+    fap_version=(1, 1),
+)

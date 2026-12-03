@@ -1,0 +1,11 @@
+App(
+    appid="guaita_refranyer",
+    name="El refranyer",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="refranyer_app",
+    requires=["gui"],
+    stack_size=2048,
+    order=24,
+    fap_category="Catalanades",
+    fap_version=(1, 1),
+)

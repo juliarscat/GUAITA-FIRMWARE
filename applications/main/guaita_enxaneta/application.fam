@@ -1,0 +1,11 @@
+App(
+    appid="guaita_enxaneta",
+    name="Enxaneta",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="enxaneta_app",
+    requires=["gui", "storage"],
+    stack_size=2048,
+    order=20,
+    fap_category="Catalanades",
+    fap_version=(0, 1),
+)

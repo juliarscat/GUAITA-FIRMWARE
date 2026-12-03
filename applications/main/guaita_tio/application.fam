@@ -1,0 +1,11 @@
+App(
+    appid="guaita_tio",
+    name="Fem cagar el Tio",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="tio_app",
+    requires=["gui"],
+    stack_size=2048,
+    order=22,
+    fap_category="Catalanades",
+    fap_version=(0, 1),
+)

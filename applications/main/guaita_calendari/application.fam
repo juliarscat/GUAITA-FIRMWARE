@@ -1,0 +1,11 @@
+App(
+    appid="guaita_calendari",
+    name="Calendari catala",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="calendari_app",
+    requires=["gui"],
+    stack_size=2048,
+    order=25,
+    fap_category="Catalanades",
+    fap_version=(1, 0),
+)

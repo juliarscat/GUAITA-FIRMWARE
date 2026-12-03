@@ -1,0 +1,8 @@
+App(
+    appid="loader_chaining_a",
+    name="Prova d'encadenament del carregador: aplicacio A",
+    apptype=FlipperAppType.DEBUG,
+    entry_point="chaining_test_app_a",
+    stack_size=1 * 1024,
+    fap_category="Debug",
+)

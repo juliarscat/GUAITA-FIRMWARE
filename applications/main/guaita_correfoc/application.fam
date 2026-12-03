@@ -1,0 +1,11 @@
+App(
+    appid="guaita_correfoc",
+    name="Correfoc",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="correfoc_app",
+    requires=["gui"],
+    stack_size=2048,
+    order=21,
+    fap_category="Catalanades",
+    fap_version=(0, 1),
+)
