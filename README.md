@@ -84,7 +84,7 @@ GUAITA-FIRMWARE és un projecte independent i no està afiliat oficialment a Fli
 Les funcions de ciberseguretat i comunicacions radioelèctriques s’han d’utilitzar de manera responsable, en entorns autoritzats i respectant la legislació aplicable.
 
 <p align="center">
-  <img src="captures/31.png" width="512">
+  <img src="captures/3.png" width="512">
 </p>
 
 ## Crèdits i llicències
