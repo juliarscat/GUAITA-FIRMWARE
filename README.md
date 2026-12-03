@@ -1,6 +1,9 @@
 # GUAITA-FIRMWARE per a Flipper Zero
 
 *Tecnologia lliure. Llengua viva. Coneixement compartit.*
+<p align="center">
+  <img src="captures/1.png" width="512">
+</p>
 
 GUAITA FIRMWARE és una versió modificada i catalanitzada dels firmwares Unleashed i original per a Flipper Zero, amb identitat gràfica pròpia, aplicacions exclusives i elements de la cultura catalana.
 
@@ -16,6 +19,9 @@ I sí: algunes il·lustracions de GUAITA inclouen el dofí amb barretina.
 - Pantalles de benvinguda i actualització en català.
 - Set aplicacions culturals integrades a la categoria **Catalanades**.
 - Codi font disponible sota GPL-3.0, amb els avisos i les llicències dels components de tercers.
+  <p align="center">
+  <img src="captures/2.png" width="512">
+</p>
 
 ## Catalanades
 
@@ -41,6 +47,10 @@ Les versions publicades es trobaran a [Releases](https://github.com/juliarscat/g
 - **TGZ:** paquet d’actualització del firmware.
 
 > **Abans d’instal·lar:** fes una còpia de seguretat de les dades i la configuració del Flipper Zero.
+
+<p align="center">
+  <img src="captures/31.png" width="512">
+</p>
 
 ## Instal·lació
 
@@ -72,6 +82,10 @@ La traducció es troba en fase de prova i revisió. Encara hi pot haver textos p
 GUAITA-FIRMWARE és un projecte independent i no està afiliat oficialment a Flipper Devices ni a DarkFlippers.
 
 Les funcions de ciberseguretat i comunicacions radioelèctriques s’han d’utilitzar de manera responsable, en entorns autoritzats i respectant la legislació aplicable.
+
+<p align="center">
+  <img src="captures/31.png" width="512">
+</p>
 
 ## Crèdits i llicències
 
