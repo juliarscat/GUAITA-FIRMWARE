@@ -116,4 +116,4 @@ Tecnologia lliure. Llengua viva. Coneixement compartit.
 
 [juliars.cat](https://www.juliars.cat/)
 
-Nota: els documents tècnics han estat revisats per la IA Gepi.
+Nota: La documentació tècnica ha estat elaborada i revisada amb l'assistència de Gepi (intel·ligència artificial).
