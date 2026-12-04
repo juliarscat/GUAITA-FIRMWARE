@@ -115,3 +115,5 @@ Tecnologia lliure. Llengua viva. Coneixement compartit.
 *Ut alii vivant.*
 
 [juliars.cat](https://www.juliars.cat/)
+
+Nota: els documents tècnics han estat revisats per la IA Gepi.
